@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="rompecabezas_futbol" version="0.1.3">
+ <settings>
+  <title>rompecabezas futbol</title>
+  <revision description="created" date="12/29/25" />
+  <author name="Juliana Colin" mail="julianacolinp18@gmail.com" rol="Estudiante" />
+  <language>es</language>
+  <description>
+   <p>Nada</p>
+  </description>
+  <descriptors area-codes="ef, tec" level-codes="PRI, SEC" />
+  <icon192 file="equipo de futbol unido.jpg" />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es">
+    <p>Nada</p>
+   </description>
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="Rompecabezas del futbol" />
+ </sequence>
+ <activities>
+  <activity class="@puzzles.DoublePuzzle" name="Rompecabezas del futbol" code="">
+   <description />
+   <messages>
+    <cell type="final">
+     <style />
+     <p>¡Muy bien!</p>
+    </cell>
+    <cell type="finalError">
+     <style />
+     <p>¡Uy, no!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xC0C0C0" border="true" />
+   </settings>
+   <cells rows="4" cols="5" border="true" image="equipo de futbol unido.jpg">
+    <style />
+    <shaper class="@Rectangular" cols="5" rows="4" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="equipo de futbol unido.jpg" file="equipo_de_futbol_unido.jpg" />
+ </mediaBag>
+</JClicProject>
+
